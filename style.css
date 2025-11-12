@@ -1,0 +1,321 @@
+/* --- الإعدادات العامة وإعادة التعيين --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* --- 1. تصميم رأس الصفحة (الهيدر) --- */
+.main-header {
+    background-color: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+    margin-left: 15px;
+}
+
+.brand-name {
+    font-size: 24px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* --- 2. تصميم قسم البطل (Hero Section) --- */
+.hero-section {
+    background-image: url('images/hero-image.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 70vh;
+    background-color: #000; /* خلفية سوداء للفراغات */
+    
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7); /* ظل للنص ليصبح أوضح */
+}
+
+.hero-content h1 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 1.5em;
+    font-weight: 300;
+}
+
+/* --- 3. تصميم قسم الأصناف (الصفحة الرئيسية) --- */
+.categories-section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.categories-section h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+
+.category-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.category-card {
+    width: 45%;
+    min-height: 400px;
+    
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    text-decoration: none;
+    color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    background-color: #f4f4f4; /* خلفية فاتحة للفراغات */
+}
+
+.category-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.card-content {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px 30px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.category-card:hover .card-content {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.card-content h3 {
+    font-size: 2em;
+}
+
+/* --- 4. تصميم تذييل الصفحة (الفوتر) --- */
+.main-footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.main-footer p {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+}
+
+/* زر واتساب (النمط الأساسي) */
+.whatsapp-button {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.whatsapp-button:hover {
+    background-color: #1DA851;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 0.9em;
+    color: #777;
+}
+
+/* --- 5. تصميم صفحات المنتجات (السلايدر) --- */
+
+.product-page-section {
+    padding: 40px 0;
+}
+
+.product-page-section h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #008CBA;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* تصميم صف المنتجات (مثل "بلايز شتوية") */
+.product-row {
+    margin-bottom: 50px;
+}
+
+.product-row h3 {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 10px; /* تقليل المسافة */
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+.product-row > p { /* الوصف العام للمنتج */
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+
+/* حاوية الصور القابلة للّف (السلايدر) */
+.image-carousel {
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 20px;
+    padding: 20px 10px;
+    
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+}
+
+/* تصميم كل منتج داخل السلايدر */
+.product-item {
+    flex: 0 0 auto;
+    width: 280px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    scroll-snap-align: start;
+    
+    display: flex; /* 💡 إضافة جديدة لتنظيم الزر بالأسفل */
+    flex-direction: column;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.product-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.product-item .item-name {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+    padding: 10px 15px 5px 15px;
+    text-align: right;
+    flex-grow: 1; /* 💡 يدفع السعر والزر للأسفل */
+}
+
+.product-item .item-price {
+    font-size: 1em;
+    color: #008CBA;
+    font-weight: bold;
+    padding: 0 15px 15px 15px;
+    text-align: right;
+}
+
+/* زر الواتساب الخاص بالقسم (القديم، أصبح الآن داخل البطاقة) */
+.product-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1em;
+}
+
+/* --- 💡 كود جديد: تصميم الزر داخل بطاقة السلايدر 💡 --- */
+.product-item-button {
+    display: inline-block;
+    width: calc(100% - 30px); /* زر بعرض البطاقة مع هوامش */
+    margin: 0 15px 15px 15px; /* هوامش داخل البطاقة (أزلنا الهامش العلوي) */
+    padding: 10px;
+    font-size: 1em;
+    /* (سيرث بقية الأنماط من .whatsapp-button) */
+}
+
+
+/* --- 6. تصميم متجاوب (للهواتف) --- */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.5em;
+    }
+    .hero-content p {
+        font-size: 1.2em;
+    }
+
+    .category-grid {
+        flex-direction: column;
+    }
+
+    .category-card {
+        width: 100%;
+        min-height: 250px;
+    }
+    
+    /* تصميم السلايدر على الهاتف */
+    .product-item {
+        width: 220px;
+    }
+    .product-item img {
+        height: 250px;
+    }
+}
